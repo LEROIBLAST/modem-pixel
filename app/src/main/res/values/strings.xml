@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Modem Pixel</string>
+
+    <string name="status_active">ACTIF</string>
+    <string name="status_inactive">INACTIF</string>
+    <string name="status_no_action">Aucune action</string>
+
+    <string name="mode_root">Mode : Root (accès complet)</string>
+    <string name="mode_shizuku">Mode : Shizuku (sans root)</string>
+    <string name="mode_limited">Mode : Limité — activez Shizuku ou Root</string>
+
+    <string name="btn_grant_shizuku">Autoriser Shizuku</string>
+    <string name="btn_radio_info">Menu Radio (*#*#4636#*#*)</string>
+    <string name="toast_shizuku_missing">Shizuku n\'est pas démarré sur ce Pixel.</string>
+
+    <string name="opt_master_title">Protection active</string>
+    <string name="opt_master_desc">Arrière-plan événementiel · 0 % polling</string>
+
+    <string name="opt_wifi_title">Couper data en Wi-Fi</string>
+    <string name="opt_wifi_desc">Désactive mobile_data_always_on et les données sous Wi-Fi</string>
+
+    <string name="opt_screen_off_title">4G/LTE écran éteint</string>
+    <string name="opt_screen_off_desc">Coupe la 5G après 45 s de veille (anti-chauffe)</string>
+
+    <string name="opt_force_lte_title">Forcer 4G/LTE permanent</string>
+    <string name="opt_force_lte_desc">Désactive totalement la 5G NR</string>
+
+    <string name="opt_low_bat_title">Éco batterie critique</string>
+    <string name="opt_low_bat_desc">4G forcée sous 20 % de batterie</string>
+
+    <string name="notif_channel_name">Modem Pixel (Silencieux)</string>
+    <string name="notif_active_text">Veille modem active</string>
+
+    <string name="tile_on">Actif</string>
+    <string name="tile_off">Inactif</string>
+</resources>
